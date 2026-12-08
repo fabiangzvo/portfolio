@@ -14,6 +14,20 @@ function Portfolio() {
   const items = useMemo<CardProps[]>(
     () => [
       {
+        description: translations("quizzifyDescription"),
+        title: translations("quizzifyTitle"),
+        imageUrl: "/quizzify-v2.png",
+        link: "https://brain-quizzify.netlify.app",
+        stackList: ["react", "next", "typescript", "tailwind"],
+      },
+      {
+        description: translations("levantandonosDescription"),
+        title: translations("levantandonosTitle"),
+        imageUrl: "/levantandonos.png",
+        link: "https://levantandonos.vercel.app",
+        stackList: ["react", "next", "typescript", "tailwind"],
+      },
+      {
         description: translations("wordSearchDescription"),
         title: translations("wordSearchTitle"),
         imageUrl: "/word-puzzle.png",
@@ -41,13 +55,6 @@ function Portfolio() {
         link: "https://spotify-client.vercel.app",
         stackList: ["react", "next", "typescript", "tailwind"],
       },
-      {
-        description: translations("quizzifyDescription"),
-        title: translations("quizzifyTitle"),
-        imageUrl: "/quizzify.png",
-        link: "https://brain-quizzify.netlify.app",
-        stackList: ["react", "next", "typescript", "tailwind"],
-      },
     ],
     [translations],
   );
@@ -65,14 +72,14 @@ function Portfolio() {
           }}
         />
       </div>
-      <div className="relative h-[50vh] w-[44vh] max-w-[75vw] max-md:h-[30vh] max-md:w-[30vh] flex-shrink-0 flex justify-center items-end">
-        <span className="shape-2 texture-3 bg-primary h-[44vh] max-md:h-[26vh] max-h-[75vw]" />
-        <div className="w-full h-4/5 absolute bottom-0">
+      <div className="relative h-[58vh] w-[54vh] max-w-[82vw] max-md:h-[38vh] max-md:w-[38vh] flex-shrink-0 flex justify-center items-end">
+        <span className="shape-2 texture-3 bg-primary h-[50vh] max-md:h-[32vh] max-h-[80vw]" />
+        <div className="w-full h-full absolute bottom-2 scale-110">
           <Image
             src="/user-pc.png"
             alt="portfolio"
             fill
-            className="[clip-path:circle(70%)] [filter:drop-shadow(0_6px_12px_var(--shadow))] z-30 object-contain"
+            className="[clip-path:circle(75%)] [filter:drop-shadow(0_6px_12px_var(--shadow))] z-30 object-contain"
           />
         </div>
       </div>

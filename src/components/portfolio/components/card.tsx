@@ -72,7 +72,7 @@ function CardComponent(props: CardProps) {
           className="w-full h-full inset-0 object-cover"
           src={imageUrl}
           alt={title}
-          style={{ objectPosition: "50% 20%" }}
+          style={{ objectPosition: "40% 20%" }}
         />
 
         <CardFooter className="absolute bottom-0 z-10 flex items-center justify-between gap-3 px-6 py-4 bg-gray-200/80 dark:bg-slate-900/80 backdrop-blur-md">

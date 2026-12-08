@@ -69,7 +69,7 @@
   },
   "portfolio": {
     "label": "portfolio",
-    "description": "Step into my digital world where versatility meets innovation. Each project in my portfolio is the result of merging frontend and backend, from captivating interfaces to robust systems. Discover how I transform ideas into complete solutions with an inspiring and functional touch.",
+    "description": "A curated selection of projects bridging intuitive interface design with solid backend architectures. Explore how I turn ideas into complete, functional, and scalable web applications.",
     "work": "Work",
     "visit": "Visit",
     "wordSearchDescription": "Dive into the challenge of word searches: compete in real-time, invite your friends, and challenge the AI to create your own words.",
@@ -81,7 +81,9 @@
     "spotyTitle": "SpotyClient",
     "spotyDescription": "Explore the evolution of music with our redesigned app, taking the Spotify experience to new levels. Discover an inspiring UI.",
     "quizzifyTitle": "Quizzify",
-    "quizzifyDescription": " Challenge your mind with fun and educational questions across a wide range of topics. Compete with friends, track your progress, and become an expert while having a blast."
+    "quizzifyDescription": " Create quizzes quickly with the help of AI, open rooms, and learn from every answer. Build a quiz in minutes, share it with a code, and instantly see who got it right and why.",
+    "levantandonosTitle": "Levantandonos",
+    "levantandonosDescription": "We connect families affected by the August 10 earthquake in Colombia with donors and volunteers. Post exactly what you need and receive direct support with no intermediaries—or offer help with whatever resources you have available."
   },
   "contact": {
     "email": "Email",

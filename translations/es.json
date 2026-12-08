@@ -69,7 +69,7 @@
   },
   "portfolio": {
     "label": "Portafolio",
-    "description": "Adéntrate en mi mundo digital donde la versatilidad se encuentra con la innovación. Cada proyecto en mi portafolio es el resultado de fusionar el frontend y el backend, desde interfaces cautivadoras hasta sistemas robustos, descubre cómo transformo ideas en soluciones completas con un toque inspirador y funcional.",
+    "description": "Una selección de proyectos donde conecto el diseño de interfaces intuitivas con arquitecturas backend sólidas. Aquí puedes explorar cómo transformo ideas en aplicaciones web completas, funcionales y listas para escalar.",
     "work": "Trabajo",
     "visit": "Visitar",
     "wordSearchDescription": "Sumérgete en el desafío de las sopas de letras: compite en tiempo real, invita a tus amigos y desafía a la IA para crear tus propias palabras.",
@@ -83,7 +83,9 @@
     "spotyTitle": "SpotyClient",
     "spotyDescription": "Explora la evolución musical con nuestro rediseño de la app, llevando la experiencia de Spotify a otros niveles. Descubre una interfaz inspiradora.",
     "quizzifyTitle": "Quizzify",
-    "quizzifyDescription": "Desafía tu mente con preguntas divertidas y educativas en una amplia variedad de temas. Compite con amigos, sigue tu progreso y conviértete en un experto mientras te diviertes."
+    "quizzifyDescription": "Crea cuestionarios, abre salas y aprende de cada respuesta. Arma un cuestionario en minutos, compártelo con un código y revisa al instante quién acertó y por qué.Crea cuestionarios de manera rapida apoyandote de la IA, abre salas y aprende de cada respuesta. Arma un cuestionario en minutos, compártelo con un código y revisa al instante quién acertó y por qué.",
+    "levantandonosTitle": "Levantandonos",
+    "levantandonosDescription": "Conectamos a las familias afectadas por el sismo del pasado 10 de agosto en Colombia con donantes y voluntarios. Publica exactamente lo que necesitas y recibe apoyo directo, sin intermediarios; también puedes ofrecer ayuda con los recursos que tengas disponibles."
   },
   "contact": {
     "email": "Correo",
