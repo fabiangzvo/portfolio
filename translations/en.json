@@ -62,10 +62,10 @@
     "swatitDescription": "Web development using technologies such as PHP, Angular, Wordpress, Jquery, TypeRocket. I focused on creating new functionalities such as UI creation and corrections, endpoint creation and recovery of almost lost projects.",
     "redCapDate": "August - 2025",
     "redCapPosition": "RedCap - Ssr Full Stack Developer",
-    "redCapDescription": "Custom software development using technologies such as React, Next.js, NestJS, and TypeScript. Integration of external services for casino bonus creation.",
+    "redCapDescription": "Backend architecture and API integration development for an online casino gaming platform using TypeScript, NestJS, Java, Spring Boot, and PostgreSQL. Led the integration of over 15 casino providers, focusing on the Promotools bonus system (Free Spins) while ensuring strict response times to pass technical audits required by each provider.",
     "lapzoDate": "January - 2025",
     "lapzoPosition": "Lapzo - Ssr Full Stack Developer",
-    "lapzoDescription": "Custom software development using technologies such as React, Next.js, NestJS, and TypeScript. Integration of external services for casino bonus creation."
+    "lapzoDescription": "End-to-end feature development for an EdTech platform using TypeScript, React, NestJS, PostgreSQL, and Hasura. Contributed to the design and implementation of new course integrations, refactored complex queries to optimize performance, and deployed cloud services using Firebase and GCP."
   },
   "portfolio": {
     "label": "portfolio",
