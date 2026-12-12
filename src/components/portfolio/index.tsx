@@ -44,7 +44,7 @@ function Portfolio() {
       {
         description: translations("dummyDescription"),
         title: translations("dummyTitle"),
-        imageUrl: "/dummy-app.png",
+        imageUrl: "/dummy-v3.png",
         link: "https://dummy-social-network.netlify.app",
         stackList: ["react", "next", "typescript", "tailwind"],
       },
