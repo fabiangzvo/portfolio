@@ -49,13 +49,13 @@ function Container(props: ContainerProps) {
           "w-[60vw] mb-10 max-lg:w-full max-2xl:order-first max-md:w-full": true,
           [containerTitle]: !!containerTitle,
         })}>
-        <h1
+        <h2
           className={cs({
             "font-albertSans pointer-events-none font-extrabold fill-text-transparent bg-clip-text bg-gradient-to-r to-tertiary from-primary mb-[0.2em] pr-7 max-sm:w-full text-5xl max-md:text-3xl max-md:w-full max-md:pr-0": true,
             [title]: !!title,
           })}>
           {label}
-        </h1>
+        </h2>
         <span
           className="w-full text-lg text-paragraph pointer-events-none text-wrap"
           dangerouslySetInnerHTML={{ __html: description || "" }}

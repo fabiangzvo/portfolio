@@ -35,8 +35,9 @@ function Greeting() {
           <div className="w-[50vw] h-[50vh] bg-cover bg-center bg-primary rounded-3xl max-md:w-[90vw] max-md:h-[40vh] box-texture" />
           <Image
             src="/avatar-greeting.png"
-            alt="Dev"
+            alt="Fabián Guzmán Otavo - Full Stack Software Engineer"
             fill
+            priority
             className="absolute z-20 object-contain [clip-path:circle(60%)] [filter:drop-shadow(0_6px_12px_var(--shadow))]"
           />
         </div>

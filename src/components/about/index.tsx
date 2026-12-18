@@ -16,7 +16,7 @@ function About() {
             <div className="w-full h-3/5 absolute bottom-32 max-md:bottom-20 max-sm:bottom-18 max-md:h-2/4">
               <Image
                 src="/avatar.png"
-                alt="programmer"
+                alt="Fabián Guzmán Otavo - Desarrollador Full Stack"
                 fill
                 className="[clip-path:circle(70%)] [filter:drop-shadow(0_1px_12px_var(--shadow))] z-30 object-contain"
               />

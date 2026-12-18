@@ -61,9 +61,9 @@ function Experience() {
   const intro = (
     <div className="flex flex-row max-md:flex-col items-center justify-center gap-10 max-md:gap-5 font-albertSans pr-4 max-md:pr-0">
       <div className="w-[min(420px,84vw)] max-md:w-full max-md:order-last flex-shrink-0 flex flex-col justify-center max-md:items-center max-md:text-center">
-        <h1 className="font-albertSans pointer-events-none font-extrabold fill-text-transparent bg-clip-text bg-gradient-to-r to-tertiary from-primary mb-4 text-5xl md:text-6xl max-md:text-4xl">
+        <h2 className="font-albertSans pointer-events-none font-extrabold fill-text-transparent bg-clip-text bg-gradient-to-r to-tertiary from-primary mb-4 text-5xl md:text-6xl max-md:text-4xl">
           {translations("label")}
-        </h1>
+        </h2>
         <span
           className="text-lg md:text-xl max-md:text-base text-paragraph pointer-events-none leading-relaxed"
           dangerouslySetInnerHTML={{
@@ -76,7 +76,7 @@ function Experience() {
         <div className="w-full h-4/5 absolute bottom-0">
           <Image
             src="/user-programming.png"
-            alt="programmer"
+            alt="Fabián Guzmán Otavo - Experiencia en desarrollo de software"
             fill
             className="[clip-path:circle(70%)] [filter:drop-shadow(0_6px_12px_var(--shadow))] z-30 object-contain"
           />

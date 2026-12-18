@@ -41,9 +41,9 @@ function NavbarComponent() {
             href="/"
             className="block transition text-text whitespace-nowrap font-semibold focus:outline-none max-md:flex max-md:justify-center"
           >
-            <h1 className="max-md:flex max-xl:justify-start max-md:w-full underlined cursor-pointer bg-clip-text fill-text-transparent bg-gradient-to-r to-tertiary from-primary">
+            <span className="max-md:flex max-xl:justify-start max-md:w-full underlined cursor-pointer bg-clip-text fill-text-transparent bg-gradient-to-r to-tertiary from-primary">
               Fabián Guzmán Otavo
-            </h1>
+            </span>
           </Link>
         </NavbarBrand>
       </NavbarContent>

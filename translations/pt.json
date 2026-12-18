@@ -1,4 +1,10 @@
 {
+  "seo": {
+    "title": "Fabián Guzmán Otavo | Engenheiro de Software Full Stack",
+    "description": "Portfólio de Fabián Guzmán Otavo (@fabiangzvo), Engenheiro de Software e Desenvolvedor Full Stack (+5 anos) especializado em TypeScript, React, Next.js, Node.js, NestJS e Golang.",
+    "keywords": "Fabián Guzmán Otavo, Fabian Guzman, fabiangzvo, Engenheiro de Software, Desenvolvedor Full Stack, Desenvolvedor Frontend, TypeScript, React, Next.js, Node.js, NestJS, Golang, Portfólio",
+    "jobTitle": "Engenheiro de Software & Desenvolvedor Full Stack"
+  },
   "main": {
     "greeting": "Oí! meu nome é",
     "description": "y adoro criar aplicativos da web.",
@@ -22,7 +28,7 @@
     "contact": "contato"
   },
   "about": {
-    "description": "Como desenvolvedor full stack, tenho mais de 5 anos de experiência na criação de aplicativos da Web, usando tecnologias como Typescrypt, Nodejs, Golang, React, Vue e Nextjs. Meu compromisso com o trabalho em equipe se reflete em uma atitude proativa e uma disposição constante para dar o melhor de mim, sempre aberto a mudanças. Meu foco é a criação de código de qualidade.<br/><br/>Sou um entusiasta da tecnologia, ciente de que nesse campo dinâmico sempre há oportunidades interessantes para aprender algo novo.",
+    "description": "Como desenvolvedor full stack, tenho mais de 5 anos de experiência na criação de aplicativos da Web, usando tecnologias como TypeScript, Node.js, Golang, React, Vue e Next.js. Meu compromisso com o trabalho em equipe se reflete em uma atitude proativa e uma disposição constante para dar o melhor de mim, sempre aberto a mudanças. Meu foco é a criação de código de qualidade.<br/><br/>Sou um entusiasta da tecnologia, ciente de que nesse campo dinâmico sempre há oportunidades interessantes para aprender algo novo.",
     "label": "As melhores coisas estão escritas na web."
   },
   "education": {

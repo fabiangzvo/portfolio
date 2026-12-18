@@ -1,4 +1,10 @@
 {
+  "seo": {
+    "title": "Fabián Guzmán Otavo | Full Stack Software Engineer",
+    "description": "Portfolio of Fabián Guzmán Otavo (@fabiangzvo), Full Stack Software Engineer with 5+ years building scalable web apps using TypeScript, React, Next.js, Node.js, NestJS, and Golang.",
+    "keywords": "Fabián Guzmán Otavo, Fabian Guzman, fabiangzvo, Software Engineer, Full Stack Developer, Frontend Developer, TypeScript, React, Next.js, Node.js, NestJS, Golang, Web Developer Portfolio",
+    "jobTitle": "Full Stack Software Engineer"
+  },
   "main": {
     "greeting": "Hi! my name is",
     "description": "and i love create web apps.",
@@ -22,7 +28,7 @@
     "contact": "Contact"
   },
   "about": {
-    "description": "As a full stack developer, I have more than 5 years of experience in creating web applications, using technologies  such as Typescrypt, Nodejs, Golang, React, Vue and Nextjs. My commitment to teamwork is reflected in a proactive attitude and  always willing to give the best of myself, always open to change. I focus on the creation of quality code.<br/><br/>I am a technology enthusiast, aware that in this dynamic field there are always exciting opportunities to learn something new.",
+    "description": "As a full stack developer, I have more than 5 years of experience in creating web applications, using technologies such as TypeScript, Node.js, Golang, React, Vue and Next.js. My commitment to teamwork is reflected in a proactive attitude and always willing to give the best of myself, always open to change. I focus on the creation of quality code.<br/><br/>I am a technology enthusiast, aware that in this dynamic field there are always exciting opportunities to learn something new.",
     "label": "The best things are written in the web."
   },
   "education": {
@@ -51,10 +57,10 @@
     "zenviaDate": "2 years and 3 months. 2021 - 2023",
     "zenviaPosition": "Zenvia Conversion - Full stack developer",
     "zenviaDescription": "Full Stack web development using technologies such as React, Node.js, JavaScript and TypeScript. I focused on the near real-time processing, webhooks, rebranding and integrations with external apps. In addition, I am currently responsible for detecting and fixing bugs, as well as creating new features from scratch.",
-    "andikemDate": "6 moths, 2022 - 2023",
+    "andikemDate": "6 months, 2022 - 2023",
     "andikemPosition": "Andikem - Ssr Frontend developer.",
     "andikemDescription": "I led the frontend development of a platform to manage containers globally. I used ReactJs, Bootstrap and Google Maps to create a modern and functional interface. Initially, I focused on redesigning the application, establishing a modular structure and development conventions. Then, I built each part of the application, implementing its respective functionalities. My work resulted in an efficient and easy to use platform.",
-    "licimaticDate": "1 year and 3 moths, 2020 - 2021",
+    "licimaticDate": "1 year and 3 months, 2020 - 2021",
     "licimaticPosition": "LiciMátic - Full stack developer.",
     "licimaticDescription": "Full Stack web development using technologies such as React, Pub/Sub, Node.js, JavaScript and Golang. I focused on refactoring the spaghetti code of several apps and creating new backend/frontend functionalities such as endpoint creation, Cron jobs and scrapping with near real time strategies and UI building. Finally I was focused on the complete UI redesign of the app.",
     "swatitDate": "10 months, 2019 - 2020",

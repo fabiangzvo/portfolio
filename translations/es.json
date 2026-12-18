@@ -1,4 +1,10 @@
 {
+  "seo": {
+    "title": "Fabián Guzmán Otavo | Ingeniero de Software & Full Stack",
+    "description": "Portafolio de Fabián Guzmán Otavo (@fabiangzvo), Ingeniero de Software y Desarrollador Full Stack (+5 años) especializado en TypeScript, React, Next.js, Node.js, NestJS y Golang.",
+    "keywords": "Fabián Guzmán Otavo, Fabian Guzman, fabiangzvo, Ingeniero de Software, Desarrollador Full Stack, Desarrollador Frontend, TypeScript, React, Next.js, Node.js, NestJS, Golang, Colombia, Portafolio",
+    "jobTitle": "Ingeniero de Software & Desarrollador Full Stack"
+  },
   "main": {
     "greeting": "Hola! mi nombre es",
     "description": "y me encanta crear aplicaciones web.",
@@ -22,7 +28,7 @@
     "contact": "contactar"
   },
   "about": {
-    "description": "Como desarrollador full stack, cuento con más de 5 años de experiencia en la creación de aplicaciones web, haciendo uso de tecnologías como Typescrypt, Nodejs, Golang, React, Vue y Nextjs. Mi compromiso con el trabajo en equipo se refleja en una actitud proactiva y la disposición constante de brindar lo mejor de mí, siempre abierto al cambio. Me centro en la creación de código de calidad.<br/><br/>Soy un entusiasta de la tecnología, consciente de que en este dinámico campo siempre hay oportunidades emocionantes para aprender algo nuevo.",
+    "description": "Como desarrollador full stack, cuento con más de 5 años de experiencia en la creación de aplicaciones web, haciendo uso de tecnologías como TypeScript, Node.js, Golang, React, Vue y Next.js. Mi compromiso con el trabajo en equipo se refleja en una actitud proactiva y la disposición constante de brindar lo mejor de mí, siempre abierto al cambio. Me centro en la creación de código de calidad.<br/><br/>Soy un entusiasta de la tecnología, consciente de que en este dinámico campo siempre hay oportunidades emocionantes para aprender algo nuevo.",
     "label": "Las mejores cosas están escritas en la web."
   },
   "education": {
@@ -83,7 +89,7 @@
     "spotyTitle": "SpotyClient",
     "spotyDescription": "Explora la evolución musical con nuestro rediseño de la app, llevando la experiencia de Spotify a otros niveles. Descubre una interfaz inspiradora.",
     "quizzifyTitle": "Quizzify",
-    "quizzifyDescription": "Crea cuestionarios, abre salas y aprende de cada respuesta. Arma un cuestionario en minutos, compártelo con un código y revisa al instante quién acertó y por qué.Crea cuestionarios de manera rapida apoyandote de la IA, abre salas y aprende de cada respuesta. Arma un cuestionario en minutos, compártelo con un código y revisa al instante quién acertó y por qué.",
+    "quizzifyDescription": "Crea cuestionarios de manera rápida apoyándote en la IA, abre salas y aprende de cada respuesta. Arma un cuestionario en minutos, compártelo con un código y revisa al instante quién acertó y por qué.",
     "levantandonosTitle": "Levantandonos",
     "levantandonosDescription": "Conectamos a las familias afectadas por el sismo del pasado 10 de agosto en Colombia con donantes y voluntarios. Publica exactamente lo que necesitas y recibe apoyo directo, sin intermediarios; también puedes ofrecer ayuda con los recursos que tengas disponibles."
   },

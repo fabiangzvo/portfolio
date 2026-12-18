@@ -73,7 +73,7 @@ function Contact() {
             <div className="w-full h-3/5 absolute bottom-32 max-md:bottom-20 max-sm:bottom-16 max-md:h-2/4 max-lg:h-3/6">
               <Image
                 src="/avatar-shout-cut.png"
-                alt="programmer"
+                alt="Contacto - Fabián Guzmán Otavo"
                 fill
                 className="[clip-path:circle(70%)] [filter:drop-shadow(0_1px_12px_var(--shadow))] z-30 object-contain"
               />
