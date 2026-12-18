@@ -21,14 +21,14 @@ const AlbertSans = Albert_Sans({
   variable: "--albert-sans",
 });
 
-export default function Home() {
+export default function Home({ siteUrl }: { siteUrl?: string }) {
   return (
     <SmoothScrollContainer
       className={twMerge(
         "w-full min-h-screen flex flex-col items-center justify-around lg:w-[90vw] max-lg:px-5 max-sm:px-0",
         AlbertSans.variable,
       )}>
-      <Head />
+      <Head siteUrl={siteUrl} />
       <AnimatePresence mode="wait">
         <ScrollSection
           key="greeting"
@@ -72,9 +72,16 @@ export default function Home() {
 }
 
 export async function getStaticProps({ locale }: GetStaticPropsContext) {
+  const siteUrl = (
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    process.env.URL ||
+    "https://fabiangzvo.netlify.app"
+  ).replace(/\/+$/, "");
+
   return {
     props: {
       messages: (await import(`../../translations/${locale}.json`)).default,
+      siteUrl,
     },
   };
 }

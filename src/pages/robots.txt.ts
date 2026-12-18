@@ -1,7 +1,7 @@
 import { GetServerSideProps } from "next";
 
 function resolveBaseUrl(req: Parameters<GetServerSideProps>[0]["req"]): string {
-  const envUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  const envUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.URL;
   if (envUrl) {
     return envUrl.replace(/\/+$/, "");
   }

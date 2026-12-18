@@ -9,15 +9,15 @@ const OG_LOCALE_MAP: Record<string, string> = {
   pt: "pt_BR",
 };
 
-function getBaseUrl(): string {
-  const envUrl = process.env.NEXT_PUBLIC_SITE_URL;
-  if (envUrl) {
-    return envUrl.replace(/\/+$/, "");
+function getBaseUrl(siteUrlProp?: string): string {
+  const candidate = siteUrlProp || process.env.NEXT_PUBLIC_SITE_URL;
+  if (candidate) {
+    return candidate.replace(/\/+$/, "");
   }
   if (typeof window !== "undefined" && window.location?.origin) {
     return window.location.origin;
   }
-  return "";
+  return "https://fabiangzvo.netlify.app";
 }
 
 function buildLocaleUrl(
@@ -32,7 +32,7 @@ function buildLocaleUrl(
   return full || "/";
 }
 
-function MainPageHead() {
+function MainPageHead({ siteUrl }: { siteUrl?: string }) {
   const router = useRouter();
   const seo = useTranslations("seo");
 
@@ -41,7 +41,7 @@ function MainPageHead() {
   const locales = router.locales || ["es", "en", "pt"];
   const cleanPath = (router.asPath || "/").split(/[?#]/)[0] || "/";
 
-  const baseUrl = getBaseUrl();
+  const baseUrl = getBaseUrl(siteUrl);
   const canonicalUrl = buildLocaleUrl(baseUrl, locale, defaultLocale, cleanPath);
   const ogImageUrl = baseUrl ? `${baseUrl}/portfolio.jpeg` : "/portfolio.jpeg";
 
